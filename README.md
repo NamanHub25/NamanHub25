@@ -1,4 +1,4 @@
-![The Curiosity Lab — Naman Mehrotra (Cheeks). Code. Coffee. Curiosity.](assets/lab-banner.png)
+![The Curiosity Lab — Naman Mehrotra (Cheeks). Code. Coffee. Curiosity.](lab-banner.png)
 
 I'm Naman, a computer science engineering student and aspiring product engineer. I like understanding how things work — from computer systems to the physical universe.
 
@@ -6,7 +6,7 @@ I approach engineering and physics the same way: start with the fundamentals, as
 
 [Portfolio](https://namanmehrotra.dev/) · [Substack](https://substack.com/@namanmehrotra) · [LinkedIn](https://www.linkedin.com/in/naman-mehrotra-5290b428b)
 
-![Terminal: Systems programming, physics and writing.](assets/lab-terminal.gif)
+![Terminal: Systems programming, physics and writing.](lab-terminal.gif)
 
 ## On the workbench
 
@@ -32,7 +32,7 @@ I approach engineering and physics the same way: start with the fundamentals, as
 | **Signal & Campus** | Earlier product concepts in developer discovery and academic knowledge sharing |
 | **Doppio** | The intersection of coffee, technology and human experiences |
 
-[Explore my portfolio](https://namanmehrotra.dev/#projects) · [Read the lab notebook](notes/lab-notebook.md)
+[Explore my portfolio](https://namanmehrotra.dev/#projects) · [Read the lab notebook](lab-notebook.md)
 
 ## Outside the lab
 
