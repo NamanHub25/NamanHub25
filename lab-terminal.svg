@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="155" viewBox="0 0 1200 155">
+  <rect x="1" y="1" width="1198" height="153" rx="12" fill="#0c1320" stroke="#3b4964" stroke-width="2"/>
+  <path d="M1 38 H1199" stroke="#34445c"/>
+  <circle cx="26" cy="20" r="5" fill="#ff8b9e"/><circle cx="43" cy="20" r="5" fill="#e9c98b"/><circle cx="60" cy="20" r="5" fill="#80d9bb"/>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#91a4bf">
+    <text x="600" y="25" text-anchor="middle">cheeks@lab — zsh</text>
+  </g>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="21">
+    <text x="25" y="72" fill="#67e8f9">cheeks@lab:~$ <tspan fill="#e6edf3">cat current-focus.txt</tspan></text>
+    <text x="25" y="100" fill="#abbbd2">systems engineering  /  physics  /  writing</text>
+    <text x="25" y="128" fill="#67e8f9">cheeks@lab:~$</text>
+  </g>
+  <circle cx="1150" cy="20" r="4" fill="#67e8f9"/><path d="M1161 20h19" stroke="#67e8f9" stroke-width="1.5"/>
+  <rect x="199" y="110" width="13" height="24" rx="2" fill="#67e8f9"/>
+</svg>

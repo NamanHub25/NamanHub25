@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Cheeks — the Curiosity Lab</title>
+  <desc id="desc">A dark research notebook-inspired banner for Naman Mehrotra. Code, coffee, curiosity; with an abstract cyan and violet orbital diagram.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a101a"/><stop offset=".65" stop-color="#101524"/><stop offset="1" stop-color="#19162b"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#8275d6" stop-opacity=".24"/><stop offset="1" stop-color="#8275d6" stop-opacity="0"/></radialGradient>
+    <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#68e6ee"/><stop offset="1" stop-color="#aa91ff"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#91a3c4" stroke-opacity=".075" stroke-width="1"/></pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="358" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <circle cx="973" cy="171" r="260" fill="url(#glow)"/>
+    <path d="M770 40V273" stroke="#6f7d9c" stroke-opacity=".22" stroke-dasharray="3 7"/>
+    <g font-family="DejaVu Sans Mono, monospace" font-size="14" letter-spacing="2.2" fill="#7ee6ee">
+      <text x="56" y="56">CHEEKS / OPEN LABORATORY</text>
+    </g>
+    <g font-family="DejaVu Sans, sans-serif">
+      <text x="53" y="133" fill="#f0f4fa" font-size="53" font-weight="700" letter-spacing="-1.6">The Curiosity</text>
+      <text x="53" y="206" fill="#a7eaf1" font-size="76" font-weight="700" letter-spacing="-2.8">Lab.</text>
+      <text x="57" y="257" fill="#b3bdd1" font-size="21">Code. Coffee. Curiosity.</text>
+    </g>
+    <g transform="translate(984 171)" fill="none">
+      <circle r="126" stroke="#9ba9cb" stroke-opacity=".22" stroke-dasharray="3 8"/>
+      <circle r="95" stroke="#92a5ca" stroke-opacity=".18"/>
+      <path d="M-151 0H151M0-145V145" stroke="#8397bf" stroke-opacity=".25" stroke-dasharray="3 6"/>
+      <ellipse rx="47" ry="123" transform="rotate(-36)" stroke="url(#orbit)" stroke-width="1.5" opacity=".91"/>
+      <ellipse rx="47" ry="123" transform="rotate(36)" stroke="url(#orbit)" stroke-width="1.5" opacity=".74"/>
+      <ellipse rx="120" ry="54" transform="rotate(0)" stroke="url(#orbit)" stroke-width="1.5" opacity=".62"/>
+      <circle r="29" fill="#8c93e6" fill-opacity=".10" stroke="#aab6fa" stroke-opacity=".8"/>
+      <circle r="9" fill="#c3b5ff" stroke="#e8e0ff" stroke-width="1.5"/>
+      <circle cx="70" cy="-88" r="5.5" fill="#a78bfa"/>
+      <circle cx="-118" cy="10" r="5" fill="#67e8f9"/>
+      <circle cx="55" cy="82" r="3.5" fill="#c4b5fd"/>
+      <path d="M-126 -126h18m-18 0v18M126 -126h-18m18 0v18M-126 126h18m-18 0v-18M126 126h-18m18 0v-18" stroke="#8495b6" stroke-opacity=".62"/>
+    </g>
+    <g font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#8e9ab9" letter-spacing="1.4">
+      <text x="827" y="26">AN ORBIT OF IDEAS</text>
+      <text x="1127" y="300" text-anchor="end">ABSTRACT STUDY</text>
+    </g>
+    <path d="M56 300H744" stroke="#67748e" stroke-opacity=".42"/>
+    <g font-family="DejaVu Sans Mono, monospace" font-size="15">
+      <text x="56" y="331" fill="#d4dced">NAMAN MEHROTRA</text>
+      <text x="284" y="331" fill="#8494af">/ @NamanHub25</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="358" rx="18" stroke="#536487" stroke-opacity=".68" stroke-width="2" fill="none"/>
+</svg>

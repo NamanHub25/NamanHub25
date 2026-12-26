@@ -1,53 +1,41 @@
-# 👋 Hey, I'm Naman Mehrotra (@NamanHub25)
+![The Curiosity Lab — Naman Mehrotra (Cheeks). Code. Coffee. Curiosity.](assets/lab-banner.png)
 
-I'm an Aspiring Product Engineer with a strong inclination towards **Backend Engineering, Distributed Systems, and System Design.
+I'm Naman, a computer science engineering student and aspiring product engineer. I like understanding how things work — from computer systems to the physical universe.
 
- 👀 Interested in: Backend Engineering, System Design, Distributed Systems, Scalable Architectures, and Product Development.
-  
-🌱 Currently learning: Backend Engineering with JavaScript, Node.js, Express.js, databases, networking, operating systems, and system design — progressing from fundamentals to advanced engineering concepts.
-  
- 🧠 My Learning Ecosystem: I'm building a public Notion repository documenting my backend engineering journey, from JavaScript fundamentals to Redis, Nginx, load balancing, authentication, authorization, and distributed systems.
-  
-🚀 Building: Doppio — a social networking platform focused on meaningful human connections, with a long-term vision of connecting digital networking with real-world coffee houses and meetups.
-  
-💻 Projects: Working on backend-heavy applications and exploring how reliable, scalable systems are designed and implemented.
-  
-🏢 Currently: Software Developer Intern at Zidio, gaining practical experience building real-world software systems.
-  
-📚 Also learning: Data Structures and Algorithms in Java, along with software engineering fundamentals.
-  
-🤝 Open to: Collaborating with developers, learning from experienced engineers, and contributing to meaningful products.
+I approach engineering and physics the same way: start with the fundamentals, ask better questions, experiment, and document what I learn.
 
-✍️ Beyond code: I love writing, exploring ideas, and meeting people from different backgrounds.
-  
-📫 Connect with me:
+[Portfolio](https://namanmehrotra.dev/) · [Substack](https://substack.com/@namanmehrotra) · [LinkedIn](https://www.linkedin.com/in/naman-mehrotra-5290b428b)
 
-[LinkedIn](https://www.linkedin.com/in/naman-mehrotra-5290b428b/)
-    
+![Terminal: Systems programming, physics and writing.](assets/lab-terminal.gif)
 
-> ⚡ Fun fact: I believe great products are built with technology, creativity, and an understanding of people.
+## On the workbench
 
----
+| Field | Current interests |
+| :--- | :--- |
+| **Systems engineering** | C, Go, Rust, networking, operating systems and distributed systems |
+| **Physics** | Rebuilding my foundations in classical physics and working toward relativity and quantum mechanics |
+| **Product thinking** | Designing meaningful products and understanding the trade-offs behind them |
+| **Writing** | CupStories — essays on curiosity, life and the questions we carry |
 
-### One thing I'd add to your GitHub profile
+## Tools of the trade
 
-Your About section tells people who you are. Your **profile README should demonstrate what you're actually building and learning.**
+`C` · `Go` · `Rust` · `Python` · `Java` · `PostgreSQL` · `Redis` · `Docker`
 
-Once your Notion ecosystem is ready, I'd add a section like:
+`Linux / WSL` · `Neovim` · `Git` · `React`
 
+## Experiments & ideas
 
-##🧠 My Backend Engineering Journey
+| Project | What I'm exploring |
+| :--- | :--- |
+| **Server in C** | Building a server from scratch; getting closer to sockets and networking fundamentals |
+| **The Quantum Diaries** | Personal study notes while revisiting physics from first principles |
+| **Signal & Campus** | Earlier product concepts in developer discovery and academic knowledge sharing |
+| **Doppio** | The intersection of coffee, technology and human experiences |
 
-I'm documenting my learning journey from backend
-fundamentals to distributed systems and scalable
-architecture.
+[Explore my portfolio](https://namanmehrotra.dev/#projects) · [Read the lab notebook](notes/lab-notebook.md)
 
-📖 [Explore My Learning Repository](https://app.notion.com/p/Backend-Engineering-3e140f58f09680f28e9fce6576af3378?source=copy_link)
+## Outside the lab
 
-Topics include:
-- Backend Engineering
-- System Design
-- Distributed Systems
-- Networking & OS Fundamentals
-- Databases & Caching
-- Scalability & Reliability
+I write essays, love coffee and enjoy conversations with people who see the world differently. I'm interested in meaningful internship opportunities and collaborations in engineering and scientific computing.
+
+> A little less ordinary, a little more curious.
